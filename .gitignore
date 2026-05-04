@@ -1,0 +1,25 @@
+# Binaries and executables
+*.exe
+*.dll
+*.o
+*.obj
+
+# Build artifacts
+build/
+out/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+
+# Packaging outputs
+*.zip
+PoolSDL-Windows-*/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude config
+.claude/
